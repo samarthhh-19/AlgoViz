@@ -1,7 +1,6 @@
 # AlgoViz
 
-An interactive web application that transforms complex algorithms into intuitive, step by step visual animations. Designed for students, educators, and developers to understand how algorithms work through real time execution.
-
+An interactive web application that transforms complex algorithms into intuitive, step by step visual animations. 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
