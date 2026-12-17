@@ -17,7 +17,7 @@ An interactive web application that transforms complex algorithms into intuitive
 
 ## Preview
 
-> Add screenshots or a GIF here
+
 
 ---
 
